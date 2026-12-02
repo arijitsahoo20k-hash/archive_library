@@ -1,0 +1,29 @@
+:root {
+  --bg: #101010;
+  --surface: #171717;
+  --surface-2: #1d1d1d;
+  --surface-3: #242424;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --text: #ece6da;
+  --muted: #8d8a84;
+  --accent: #d9ccb4;
+  --danger: #d0705f;
+  --ok: #8fae88;
+  --font-serif: 'Instrument Serif', 'Iowan Old Style', Georgia, serif;
+  --font-sans: 'DM Sans Variable', 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --topbar-h: 56px;
+  --subnav-h: 48px;
+  --mobile-nav-h: 60px;
+  --solid-1: #171717; --solid-2: #1d1d1d; --solid-3: #242424; /* never translucent: bars, menus, dialogs */
+  --radius: 6px;
+  --radius-lg: 10px;
+  color-scheme: dark;
+}
+/* When the optional scenic background is on, surfaces become slightly translucent
+   so the image shows through the page margins and gaps. */
+html.has-bg-image {
+  --surface: rgba(20, 18, 24, 0.84);
+  --surface-2: rgba(28, 25, 33, 0.86);
+  --surface-3: rgba(38, 34, 45, 0.9);
+}
